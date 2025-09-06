@@ -26,8 +26,9 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
         sendResponse({ playlists: data.items || [] });
       })
       .catch((err) => {
-        console.error("Auth Error:", err);
-        sendResponse({ error: err });
+        const errorMsg = err && err.message ? err.message : JSON.stringify(err);
+        console.error("Auth Error:", errorMsg);
+        sendResponse({ error: errorMsg });
       });
 
     return true; // async response

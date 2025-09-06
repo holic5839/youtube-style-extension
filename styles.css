@@ -5,6 +5,7 @@
   padding: 6px 12px;
   border-radius: 6px;
   cursor: pointer;
+  z-index: 100;
 }
 #my-playlist-btn:hover {
   background: #ff0000;

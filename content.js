@@ -11,9 +11,14 @@ function injectPlaylistButton() {
   btn.id = "my-playlist-btn";
   btn.innerText = "내 재생목록 불러오기";
   btn.style.marginLeft = "20px";
+  btn.style.zIndex = "100";
+  btn.style.position = "fixed";
+  btn.style.top = "10px";
+  btn.style.left = "10px";
 
   btn.onclick = () => {
     chrome.runtime.sendMessage({ type: "FETCH_PLAYLIST" }, (response) => {
+      console.log(response);
       if (response.error) {
         alert("재생목록을 가져오지 못했습니다.");
         return;
