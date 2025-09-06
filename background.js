@@ -3,6 +3,8 @@ async function getAuthToken(interactive = true) {
   return new Promise((resolve, reject) => {
     chrome.identity.getAuthToken({ interactive }, (token) => {
       if (chrome.runtime.lastError || !token) {
+        console.error("getAuthToken Error Details:", chrome.runtime.lastError);
+        console.error("Token:", token);
         reject(chrome.runtime.lastError);
       } else {
         resolve(token);

@@ -3,7 +3,7 @@
   "name": "YouTube PlayList and Style Extension",
   "version": "1.0",
   "description": "유튜브 재생목록 펼치기 + 홈 섹션 필터링",
-  "permissions": ["identity", "scripting", "activeTab"],
+  "permissions": ["identity", "storage", "scripting", "activeTab"],
   "host_permissions": [
     "https://www.youtube.com/*",
     "https://www.googleapis.com/*"
