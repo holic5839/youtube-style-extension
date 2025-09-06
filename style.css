@@ -1,0 +1,18 @@
+#my-playlist-btn {
+  background: #cc0000;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+#my-playlist-btn:hover {
+  background: #ff0000;
+}
+#my-playlist-container ul {
+  list-style: none;
+  padding: 0;
+}
+#my-playlist-container li {
+  margin: 4px 0;
+}

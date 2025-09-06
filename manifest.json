@@ -1,0 +1,25 @@
+{
+  "manifest_version": 3,
+  "name": "My YouTube Customizer",
+  "version": "1.0",
+  "description": "유튜브 재생목록 펼치기 + 홈 섹션 필터링",
+  "permissions": ["identity", "storage", "scripting", "activeTab"],
+  "host_permissions": [
+    "https://www.youtube.com/*",
+    "https://www.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": ["https://www.googleapis.com/auth/youtube.readonly"]
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}
