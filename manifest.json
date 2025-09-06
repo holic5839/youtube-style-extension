@@ -1,6 +1,6 @@
 {
   "manifest_version": 3,
-  "name": "My YouTube Customizer",
+  "name": "YouTube PlayList and Style Extension",
   "version": "1.0",
   "description": "유튜브 재생목록 펼치기 + 홈 섹션 필터링",
   "permissions": ["identity", "storage", "scripting", "activeTab"],
@@ -9,7 +9,7 @@
     "https://www.googleapis.com/*"
   ],
   "oauth2": {
-    "client_id": "YOUR_CLIENT_ID.apps.googleusercontent.com",
+    "client_id": "491336825798-vmhbjujv69146sa6e1g3cqoor9g4jspm.apps.googleusercontent.com",
     "scopes": ["https://www.googleapis.com/auth/youtube.readonly"]
   },
   "background": {
